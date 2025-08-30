@@ -1,0 +1,11 @@
+id_cliente,id_producto,id_fecha,id_empleado,numero_factura,cantidad_vendida,precio_venta_unitario,descuento_aplicado,impuesto_igv,total_venta,costo_total,utilidad_bruta,metodo_pago,canal_venta
+1,1,20230115,1,F20230001,1,350.00,0.00,63.00,413.00,180.00,233.00,Tarjeta Crédito,Tienda Física
+2,2,20230220,2,F20230002,1,1200.00,60.00,205.20,1425.20,650.00,775.20,Transferencia,Online
+3,3,20230310,3,F20230003,2,1800.00,0.00,648.00,4248.00,1900.00,2348.00,Efectivo,Tienda Física
+4,4,20230405,4,F20230004,1,450.00,22.50,76.95,569.45,250.00,319.45,Tarjeta Débito,WhatsApp
+5,5,20230512,5,F20230005,3,320.00,0.00,172.80,1152.80,510.00,642.80,Yape,Online
+6,6,20230618,6,F20230006,1,950.00,47.50,162.45,1144.95,500.00,644.95,Tarjeta Crédito,Tienda Física
+7,7,20230722,7,F20230007,2,1200.00,0.00,432.00,2832.00,1300.00,1532.00,Efectivo,Tienda Física
+8,8,20230830,8,F20230008,1,600.00,30.00,102.60,706.60,350.00,356.60,Plin,WhatsApp
+9,9,20230905,9,F20230009,2,380.00,0.00,136.80,896.80,400.00,496.80,Transferencia,Online
+10,10,20231015,10,F20230010,1,1500.00,75.00,256.50,1781.50,800.00,981.50,Tarjeta Crédito,Tienda Física

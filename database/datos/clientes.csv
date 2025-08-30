@@ -1,0 +1,11 @@
+nombre_completo,email,telefono,departamento,provincia,distrito,tipo_cliente,fecha_registro,estado_cliente
+Juan Pérez García,juan.perez@email.com,987654321,Lima,Lima,Miraflores,Nacional,2023-01-15,Activo
+María García López,maria.garcia@email.com,987654322,Lima,Lima,San Isidro,Corporativo,2023-02-20,Activo
+Carlos López Martínez,carlos.lopez@email.com,987654323,Arequipa,Arequipa,Yanahuara,Extranjero,2023-03-10,Activo
+Ana Rodríguez Fernández,ana.rodriguez@email.com,987654324,Cusco,Cusco,Cusco,Nacional,2023-04-05,Activo
+Luis Fernández Díaz,luis.fernandez@email.com,987654325,La Libertad,Trujillo,Trujillo,Nacional,2023-05-12,Activo
+Carmen Díaz Romero,carmen.diaz@email.com,987654326,Piura,Piura,Piura,Corporativo,2023-06-18,Activo
+Jorge Romero Vargas,jorge.romero@email.com,987654327,Lambayeque,Chiclayo,Chiclayo,Nacional,2023-07-22,Activo
+Sofía Vargas Mendoza,sofia.vargas@email.com,987654328,Junín,Huancayo,Huancayo,Extranjero,2023-08-30,Activo
+Miguel Mendoza Silva,miguel.mendoza@email.com,987654329,Ica,Ica,Ica,Nacional,2023-09-05,Activo
+Elena Silva Torres,elena.silva@email.com,987654330,Ancash,Huaraz,Huaraz,Corporativo,2023-10-15,Activo

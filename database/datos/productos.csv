@@ -1,0 +1,11 @@
+nombre_producto,categoria,tipo_alpaca,color,talla,precio_unitario,costo_produccion,proveedor,fecha_creacion,estado_producto
+Chaleco Premium Baby Alpaca,Chalecos,Baby Alpaca,Natural,M,350.00,180.00,Alpaca del Perú S.A.,2023-01-10,Activo
+Saco Elegante Royal Alpaca,Sacos,Royal Alpaca,Negro,L,1200.00,650.00,Textiles Andinos EIRL,2023-02-15,Activo
+Abrigo de Invierno Alpaca Suri,Abrigos,Alpaca Suri,Gris,XL,1800.00,950.00,Corporación Alpaca,2023-03-20,Activo
+Pantalón Clásico Huacaya,Pantalones,Alpaca Huacaya,Marrón,M,450.00,250.00,Hilandería Cusco,2023-04-05,Activo
+Chaleco Delgado Suri,Chalecos,Alpaca Suri,Beige,S,320.00,170.00,Manufacturas Arequipa,2023-05-12,Activo
+Saco Casual Baby Alpaca,Sacos,Baby Alpaca,Azul,L,950.00,500.00,Alpaca Premium SAC,2023-06-18,Activo
+Abrigo Ligero Huacaya,Abrigos,Alpaca Huacaya,Negro,M,1200.00,650.00,Textil Inca,2023-07-22,Activo
+Pantalón Elegante Royal,Pantalones,Royal Alpaca,Gris,L,600.00,350.00,Fibras del Sur,2023-08-30,Activo
+Chaleco Tejido Baby,Chalecos,Baby Alpaca,Rojo,S,380.00,200.00,Alpaca del Perú S.A.,2023-09-05,Activo
+Saco Formal Suri,Sacos,Alpaca Suri,Negro,XL,1500.00,800.00,Textiles Andinos EIRL,2023-10-15,Activo

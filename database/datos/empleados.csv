@@ -1,0 +1,11 @@
+nombre_empleado,cargo,sucursal,departamento_sucursal,comision_porcentaje,fecha_contratacion,salario_base,estado_empleado
+Juan Perez Quispe,Vendedor,Lima Centro,Lima,4.00,2022-06-15,1500.00,Activo
+Maria Lopez Mamani,Supervisor,Miraflores,Lima,2.50,2021-11-20,2800.00,Activo
+Carlos Garcia Condori,Gerente,Arequipa Centro,Arequipa,1.00,2020-03-10,6000.00,Activo
+Ana Torres Huamán,Vendedor,Cusco Plaza,Cusco,4.00,2022-08-12,1500.00,Activo
+Luis Mendoza Apaza,Cajero,Trujillo Mall,La Libertad,2.00,2022-01-25,1100.00,Activo
+Carmen Vargas Soto,Almacenero,Piura Centro,Piura,1.50,2022-03-18,1000.00,Activo
+Jorge Quispe Flores,Vendedor,Chiclayo Real Plaza,Lambayeque,4.00,2022-05-30,1500.00,Activo
+Sofia Huamán Taype,Supervisor,San Isidro,Lima,2.50,2021-09-15,2800.00,Vacaciones
+Miguel Soto Benavides,Vendedor,Huancayo,Junín,4.00,2022-07-22,1500.00,Activo
+Elena Flores Poma,Cajero,Ica Centro,Ica,2.00,2022-02-14,1100.00,Activo
